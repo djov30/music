@@ -1,9 +1,10 @@
 {
-  "name": "music",
+  "name": "neuralflow-api",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "NeuralFlow Express.js REST API",
+  "main": "src/server.js",
   "scripts": {
+    "start": "node src/server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
